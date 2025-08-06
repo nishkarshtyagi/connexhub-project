@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html lang="en" th:fragment="parent(content,title)" xmlns:th="http://www.w3.org/1999/xhtml">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title th:replace="${title}">Document</title>
+
+
+
+    <link href="./output.css" rel="stylesheet">
+
+    <link th:href="@{'./style.css'}" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet"/>
+
+</head>
+
+<body class="bg-gray-100">
+
+
+
+<!-- ✅ Logged-in layout -->
+
+<div th:if="${loggedin != null}">
+
+    <!-- Fixed Navbar -->
+
+    <div th:replace="user/user_navbar :: loggedinnavbar"></div>
+
+
+
+    <div class="pt-16">
+
+        <!-- Main Content -->
+
+        <div th:replace="${content}">
+
+            This is the content of base.html
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ✅ Public layout -->
+
+<div th:unless="${loggedin != null}">
+
+    <div th:replace="navbar :: navbar"></div>
+
+    <div th:replace="${content}">
+
+        This is the content of base.html
+
+    </div>
+
+</div>
+
+
+
+<footer></footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+</body>
+
+</html>

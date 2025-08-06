@@ -1,0 +1,137 @@
+<aside th:fragment="sidebar"
+
+       id="logo-sidebar"
+
+       class=" h-full fixed top-16 left-0 z-40 w-64 overflow-y-auto bg-gray-50 dark:bg-gray-800"
+
+       aria-label="Sidebar"
+
+       xmlns:th="http://www.w3.org/1999/xhtml">
+
+    <div class="h-full px-3 py-4">
+
+        <a th:href="@{/user/profile}" class="flex items-center ps-2.5 mb-5">
+
+            <img src="https://flowbite.com/docs/images/logo.svg" class="h-6 me-3 sm:h-7" alt="Flowbite Logo" />
+
+            <span class="self-center text-xl font-semibold whitespace-nowrap dark:text-white">CHUB</span>
+
+        </a>
+
+        <ul class="space-y-2 font-medium">
+
+            <li>
+
+                <a th:href="@{/user/dashboard}" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700">
+
+                    <svg class="w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400"
+
+                         xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+
+                         stroke="currentColor">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+
+                              d="M3 10h18M3 6h18M3 14h18M3 18h18"/>
+
+                    </svg>
+
+                    <span class="ml-3">Dashboard</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a th:href="@{/user/profile}" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700">
+
+                    <svg class="w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400"
+
+                         fill="none" stroke="currentColor" viewBox="0 0 24 24"
+
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+
+                              d="M5.121 17.804A13.937 13.937 0 0112 15c2.28 0 4.418.507 6.379 1.414M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+
+                    </svg>
+
+                    <span class="ml-3">Profile</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a th:href="@{/user/contacts}" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700">
+
+                    <svg class="w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400"
+
+                         xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+
+                         stroke="currentColor">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+
+                              d="M15 12H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+
+                    </svg>
+
+                    <span class="ml-3">My Contacts</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a th:href="@{/user/contact/add}" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700">
+
+                    <svg class="w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400"
+
+                         xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+
+                         stroke="currentColor">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+
+                              d="M12 4v16m8-8H4"/>
+
+                    </svg>
+
+                    <span class="ml-3">Add Contact</span>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a th:href="@{/user/settings}" class="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-100 dark:hover:bg-gray-700">
+
+                    <svg class="w-5 h-5 text-gray-500 transition duration-75 dark:text-gray-400"
+
+                         xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+
+                         stroke="currentColor">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+
+                              d="M9.75 3a.75.75 0 00-1.5 0v.611A8.25 8.25 0 003.611 8.25H3a.75.75 0 000 1.5h.611A8.25 8.25 0 008.25 20.389V21a.75.75 0 001.5 0v-.611A8.25 8.25 0 0020.389 15H21a.75.75 0 000-1.5h-.611A8.25 8.25 0 0015 3.611V3a.75.75 0 00-1.5 0v.611A8.25 8.25 0 009.75 3z"/>
+
+                    </svg>
+
+                    <span class="ml-3">Settings</span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </div>
+
+</aside>
